@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "name": "llama3-8b",
+      "endpoint": "http://localhost:11434/api/generate",
+      "provider": "ollama"
+    },
+    {
+      "name": "mistral-7b",
+      "endpoint": "http://localhost:11434/api/generate",
+      "provider": "ollama"
+    },
+    {
+      "name": "codellama-7b",
+      "endpoint": "http://localhost:11434/api/generate",
+      "provider": "ollama"
+    }
+  ],
+  "categories": ["coding", "math", "multilingual"],
+  "timeout": 30000,
+  "simulationMode": true,
+  "outputFormat": "markdown"
+}

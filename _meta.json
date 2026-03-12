@@ -1,0 +1,19 @@
+{
+  "name": "local-model-benchmark",
+  "version": "1.0.0",
+  "description": "Automatically benchmarks local models with standardized tests to identify optimal performance for coding, math, and multilingual tasks",
+  "emoji": "📊",
+  "author": "NeoSkillFactory",
+  "license": "MIT",
+  "requires": {
+    "bins": ["node"]
+  },
+  "categories": ["ai", "benchmarking", "testing", "local-models"],
+  "triggers": [
+    "benchmark local models",
+    "compare model performance",
+    "find best ai model",
+    "optimize model selection",
+    "test local llms"
+  ]
+}

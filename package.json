@@ -1,0 +1,29 @@
+{
+  "name": "local-model-benchmark",
+  "version": "1.0.0",
+  "description": "Automatically benchmarks local models with standardized tests to identify optimal performance for coding, math, and multilingual tasks",
+  "main": "scripts/index.js",
+  "scripts": {
+    "start": "node scripts/index.js",
+    "benchmark": "node scripts/index.js",
+    "benchmark:coding": "node scripts/index.js --category coding",
+    "benchmark:math": "node scripts/index.js --category math",
+    "benchmark:multilingual": "node scripts/index.js --category multilingual",
+    "test": "node --test scripts/__tests__/index.test.js"
+  },
+  "keywords": [
+    "openclaw",
+    "benchmark",
+    "local-models",
+    "llm",
+    "performance",
+    "testing",
+    "coding",
+    "math",
+    "multilingual"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
